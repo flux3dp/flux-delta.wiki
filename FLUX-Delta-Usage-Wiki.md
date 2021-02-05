@@ -1,0 +1,1 @@
+[Google Drive Link (Chinese)](https://docs.google.com/document/d/1jG20rJQHI4yIfYMHCtzjBSPxeDwHZbmWmkQfXrZcdaM/edit?fbclid=IwAR1SIeclIpjxwweO5UwhwFTCPIj4wNXAfj2MbJfGSXVKJSrF4LHs-M77yUM)
